@@ -21,7 +21,7 @@ Each repository is self-contained and has its own README with setup and run inst
 
 ---
 
-## [Robotic Manipulator Control](LINK_REPO_ROBOTIC_MANIPULATOR) – Estun software
+## [Robotic Manipulator Control]([LINK_REPO_ROBOTIC_MANIPULATOR](https://github.com/WalterAImade/Robotic_Manipulator.git)) – Estun software
 The part of the project that runs on the Estun software stack:
 - **Pick and Place**: the camera detects the cylinders and the angle of their groove; the robot picks them,
   rotates them and inserts them into the matching holes.
