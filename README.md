@@ -31,7 +31,7 @@ The part of the project that runs on the Estun software stack:
 
 Both teleoperation modes track the hands from a webcam with **MediaPipe**.
 
-## [ROS HandJog](LINK_REPO_ROS) – ROS based
+## [ROS HandJog]([LINK_REPO_ROS](https://github.com/Giuliano-Livi/Estun_teleoperation_ros2)) – ROS based
 The final step of the HandJog work, moved to **ROS**:
 - **Lower delay**: reduces the communication and teleoperation latency between hand tracking and robot motion.
 - **Teleoperated Pick and Place**: makes it possible to perform a pick and place task with the robot driven
